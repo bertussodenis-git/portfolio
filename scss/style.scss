@@ -9,6 +9,8 @@ $paper: #f6f3ec;
 $paper-warm: #efe9dc;
 $amber: #e59a2e;
 $amber-soft: #f6d79a;
+$amber-dark: #cf8620;
+$amber-pale: #faedda;
 $line: #d5d6d0;
 $white: #ffffff;
 
@@ -27,7 +29,7 @@ $desktop: 992px;
   text-transform: uppercase;
 }
 
-@mixin button($background, $text) {
+@mixin button($background, $hover, $text) {
   background-color: $background;
   border: 2px solid $background;
   color: $text;
@@ -37,8 +39,8 @@ $desktop: 992px;
 
   &:hover,
   &:focus {
-    background-color: lighten($background, 8%);
-    border-color: lighten($background, 8%);
+    background-color: $hover;
+    border-color: $hover;
     color: $text;
   }
 }
@@ -70,11 +72,11 @@ a {
 }
 
 .btn-amber {
-  @include button($amber, $ink);
+  @include button($amber, $amber-dark, $ink);
 }
 
 .btn-green {
-  @include button($green, $white);
+  @include button($green, $green-deep, $white);
 }
 
 .btn-ghost {
@@ -397,7 +399,6 @@ a {
 
   .project-stack {
     @include label;
-    letter-spacing: 0.06em;
     margin: 0;
     padding-top: 0.9rem;
     border-top: 1px solid $line;
@@ -432,7 +433,7 @@ a {
   margin-top: 2rem;
   padding: 1rem 1.25rem;
   border-left: 4px solid $amber;
-  background-color: lighten($amber, 38%);
+  background-color: $amber-pale;
   max-width: 44rem;
   font-size: 0.95rem;
 }
