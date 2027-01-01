@@ -25,8 +25,8 @@ a {
   transition: background-color 0.2s;
 }
 .btn-amber:hover, .btn-amber:focus {
-  background-color: rgb(91.5741343346%, 67.2687526074%, 32.2690029203%);
-  border-color: rgb(91.5741343346%, 67.2687526074%, 32.2690029203%);
+  background-color: #cf8620;
+  border-color: #cf8620;
   color: #14201f;
 }
 
@@ -39,8 +39,8 @@ a {
   transition: background-color 0.2s;
 }
 .btn-green:hover, .btn-green:focus {
-  background-color: rgb(8.0356506239%, 42.4741532977%, 38.4563279857%);
-  border-color: rgb(8.0356506239%, 42.4741532977%, 38.4563279857%);
+  background-color: #0a332f;
+  border-color: #0a332f;
   color: #ffffff;
 }
 
@@ -342,7 +342,6 @@ a {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
   margin: 0;
   padding-top: 0.9rem;
   border-top: 1px solid #d5d6d0;
@@ -375,7 +374,7 @@ a {
   margin-top: 2rem;
   padding: 1rem 1.25rem;
   border-left: 4px solid #e59a2e;
-  background-color: rgb(98.2124322069%, 93.05598665%, 85.630705048%);
+  background-color: #faedda;
   max-width: 44rem;
   font-size: 0.95rem;
 }
