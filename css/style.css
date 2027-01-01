@@ -238,14 +238,28 @@ a {
   width: 100%;
   border-collapse: collapse;
 }
-.datasheet caption {
-  caption-side: top;
-  padding: 0.8rem 1.1rem;
+.datasheet .datasheet-head {
+  display: flex;
+  align-items: center;
+  padding: 0.9rem 1.1rem;
+  border-bottom: 1px solid #f6d79a;
   color: #e59a2e;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   font-size: 0.72rem;
-  border-bottom: 1px solid #f6d79a;
+}
+.datasheet .datasheet-head img {
+  width: 5.5rem;
+  height: 5.5rem;
+  margin-right: 1rem;
+  border-radius: 6px;
+}
+.datasheet .datasheet-head p {
+  margin: 0;
+}
+.datasheet .datasheet-head strong {
+  color: #f6f3ec;
+  font-size: 0.95rem;
 }
 .datasheet th,
 .datasheet td {
@@ -653,4 +667,12 @@ a {
 
 .cv .cv-block .chips {
   padding-left: 0;
+}
+
+.cv-photo {
+  display: block;
+  width: 10rem;
+  height: 10rem;
+  margin-bottom: 2rem;
+  border-radius: 6px;
 }
