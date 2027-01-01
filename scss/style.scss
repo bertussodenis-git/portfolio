@@ -484,7 +484,7 @@ a {
   margin-top: 2.5rem;
 
   @media (min-width: $tablet) {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr 1fr;
   }
 
   h3 {
